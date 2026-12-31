@@ -20,8 +20,8 @@ li img{border-radius:20px;display:block} h2{font-size:22px;line-height:1.2;font-
 .b,.soon{flex:1 1 130px;min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:13px;font-weight:700;font-size:16px;text-decoration:none;padding:0 12px;text-align:center}
 .b{background:#fff;color:#0d101a} .b:active{opacity:.8} .b:focus-visible,#lang:focus-visible{outline:3px solid #ffd257;outline-offset:2px}
 .w{background:none;color:#fff;border:1.5px solid #ffffff70} .soon{color:#c0c5d4;font-weight:500;font-size:15px}
-/* visitor's own store comes first; the other one is hidden on phones */
-.ios [data-os=android],.android [data-os=ios]{display:none}
+/* both stores always show; the visitor's own store comes first */
+.ios [data-os=ios],.android [data-os=android]{order:-1}
 /* browser version earns nothing: offered only on iPhone, until the app is on the App Store */
 .android [data-os=web],.desktop [data-os=web]{display:none}
 footer{color:#a9afc0;font-size:15px;margin-top:26px;text-align:center} footer .more{color:#f3f4f8;font-size:19px;font-weight:700;margin-bottom:8px} footer a{color:inherit;display:inline-block;padding:10px}
